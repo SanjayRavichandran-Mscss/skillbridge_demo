@@ -231,14 +231,7 @@ const Leaderboard = () => {
           </div>
         )}
 
-        {/* Footer Motivation */}
-        <div className="text-center mt-12 p-6 bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-2xl shadow-lg">
-          <h3 className="text-lg font-bold mb-2">Ready to Join the Elite?</h3>
-          <p className="text-sm opacity-90 mb-4">Climb the leaderboard and unlock exclusive rewards!</p>
-          <button className="bg-white text-indigo-600 px-6 py-2 rounded-full font-semibold hover:bg-gray-100 transition-colors shadow-lg">
-            Start Quest 🚀
-          </button>
-        </div>
+ 
       </div>
     </div>
   );
